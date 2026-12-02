@@ -1,0 +1,47 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+secrets/
+**/secrets/
+credentials.json
+**/credentials.json
+profiles.yml
+**/profiles.yml
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+**/.venv/
+**/venv/
+**/env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+site-packages/
+
+# Generated artifacts
+target/
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+.vscode/
